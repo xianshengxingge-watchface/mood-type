@@ -1,0 +1,70 @@
+{
+  "item": {
+    "id": "979886449675",
+    "restype": "watchface",
+    "name": "大字情绪感知",
+    "description": "让一个大字站到画面中央，笔画有了动作，字顶还坐着一张小脸。",
+    "preview": [
+      "media/motion.webp",
+      "media/1-O66.png",
+      "media/2-O65.png",
+      "media/3-P62.png",
+      "media/4-P67.png",
+      "media/5-AOD.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "xianshengxingge",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.8",
+      "file_name": "downloads/xmb10.bin",
+      "versionCode": 65544
+    },
+    "xmrw5": {
+      "version": "1.0.5",
+      "file_name": "downloads/xmrw5.bin",
+      "versionCode": 65541
+    },
+    "xmb11": {
+      "version": "1.0.8",
+      "file_name": "downloads/xmb11.bin",
+      "versionCode": 65544
+    },
+    "xmb10p": {
+      "version": "1.0.3",
+      "file_name": "downloads/xmb10p.bin",
+      "versionCode": 65539
+    },
+    "xmrw6": {
+      "version": "1.0.5",
+      "file_name": "downloads/xmrw6.bin",
+      "versionCode": 65541
+    },
+    "xmws5": {
+      "version": "1.0.1",
+      "file_name": "downloads/xmws5.bin",
+      "versionCode": 65537
+    },
+    "xmb10nfc": {
+      "version": "1.0.8",
+      "file_name": "downloads/xmb10.bin",
+      "versionCode": 65544
+    },
+    "xmb11nfc": {
+      "version": "1.0.8",
+      "file_name": "downloads/xmb11.bin",
+      "versionCode": 65544
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
